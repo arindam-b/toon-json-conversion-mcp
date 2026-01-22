@@ -1,0 +1,10 @@
+[project]
+name = "toon-json-conversion-py-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.14.3",
+    "typing-extensions>=4.15.0",
+]
